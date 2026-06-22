@@ -59,12 +59,12 @@ const Email = () => {
 
 ## Props
 
-<ResponseField name="fontFamily" type="string">
+<ResponseField name="fontFamily" type="string" required>
   The font family you want to use. If the webFont property is configured, this
   should contain the name of that font
 </ResponseField>
 
-<ResponseField name="fallbackFontFamily" type="string">
+<ResponseField name="fallbackFontFamily" type="string" required>
   The fallback font family the system should you, if web fonts are not supported
   or the chosen font is not installed on the system.
 </ResponseField>
